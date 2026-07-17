@@ -1,35 +1,153 @@
-# Hi, I'm Gurumurugan! 👋
+# 👋 Hi, I'm Guru Murugan
 
-I am a results-driven Python Backend and Full-Stack Developer focused on building high-performance web applications, optimizing data structures, and solving real-world civic and enterprise challenges.
+## Backend Software Developer | Python & Django Enthusiast
 
----
-
-## 🚀 Featured Project
-
-### ⚡ Power Cut Check (Tamil Nadu Power Shutdown Tracker)
-A mobile-first web application that utilizes live browser GPS geolocation and a fuzzy-matching string engine (`fuse.js`) to tell citizens instantly if a scheduled TANGEDCO power outage affects their specific neighborhood.
-* **Tech Stack:** React, Vite, Tailwind CSS, OpenStreetMap Nominatim API, JavaScript
-* **Live Link:** [power-cut-check.vercel.app](https://power-cut-check.vercel.app/)
-* **Target Audience:** Digital Tamil Nadu (DiTN) & Civic Public Infrastructure
+I'm a passionate backend software developer who enjoys building scalable applications, designing REST APIs, and solving complex engineering problems. I focus on writing clean, maintainable code and continuously learning modern backend technologies.
 
 ---
 
-## 🛠️ Tech Stack & Tooling
+## 🚀 About Me
 
-### Backend & Core Logic
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Data Structures](https://img.shields.io/badge/DSA-Logic_Optimization-orange?style=for-the-badge)
-
-### Frontend & Styling
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+* 💼 Backend Software Developer
+* 🐍 Python & Django Developer
+* 🔗 Building scalable REST APIs
+* 🗄️ Experienced with PostgreSQL, MySQL & MongoDB
+* 🐳 Docker & Linux enthusiast
+* ☁️ Learning AWS, Kubernetes & Cloud Architecture
+* 📈 Interested in System Design, Performance Optimization, and Machine Learning
+* 🌱 Always learning new technologies
 
 ---
 
-## 📊 GitHub Analytics
+## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=gurumurugan123&show_icons=true&theme=dark" alt="Gurumurugan's GitHub Stats" />
-</p>
+### Languages
+
+* Python
+* JavaScript
+* SQL
+* C#
+
+### Backend
+
+* Django
+* Django REST Framework
+* FastAPI
+* Flask
+* Node.js
+* Express.js
+
+### Frontend
+
+* HTML
+* CSS
+* React
+* Tailwind CSS
+
+### Databases
+
+* PostgreSQL
+* MySQL
+* MongoDB
+* SQLite
+
+### DevOps & Cloud
+
+* Docker
+* Git
+* GitHub
+* Linux
+* AWS
+
+### Tools
+
+* VS Code
+* PyCharm
+* Postman
+* PgAdmin
+
+### Machine Learning
+
+* Pandas
+* NumPy
+* Scikit-learn
+* LightGBM
+
+---
+
+## 📂 Featured Projects
+
+### 🏡 Property Valuation System
+
+Enterprise land valuation platform with GIS integration, valuation workflows, reporting, and machine learning prediction.
+
+**Tech:** Python, Django, PostgreSQL, Docker, Celery, Redis
+
+---
+
+### 🤖 Property Value Prediction Service
+
+Machine learning service for predicting land values using LightGBM models with confidence scoring.
+
+**Tech:** Python, LightGBM, Django REST Framework
+
+---
+
+### 🛒 ShopKart
+
+E-commerce backend with authentication, product management, shopping cart, and order processing.
+
+**Tech:** Django, PostgreSQL, JWT
+
+---
+
+### 🌍 Countries Tracker
+
+A web application consuming REST APIs to display country information with a modern UI.
+
+---
+
+## 📈 Current Focus
+
+* Backend Architecture
+* High-Performance APIs
+* Database Optimization
+* Docker & Cloud Deployment
+* System Design
+* Machine Learning Integration
+
+---
+
+## 📊 GitHub Stats
+
+> Add these after creating your profile README by replacing **YOUR_GITHUB_USERNAME** with your username.
+
+```markdown
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight)
+```
+
+---
+
+## 🎯 Goals
+
+* Build scalable backend systems
+* Contribute to open source
+* Master system design
+* Learn cloud-native development
+* Create impactful software solutions
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/YOUR_GITHUB_USERNAME
+* LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN_USERNAME
+* Email: [your.email@example.com](mailto:your.email@example.com)
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
